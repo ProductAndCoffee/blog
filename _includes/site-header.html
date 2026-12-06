@@ -2,9 +2,10 @@
   <a href="/" class="portfolio-header-logo">
     <img src="{{ '/public/images/logo.png' | relative_url }}" alt="Product &amp; Coffee Logo" class="header-logo-img" />
   </a>
-  <nav class="portfolio-nav">
+  <nav class="portfolio-nav" aria-label="Primary">
     <a href="/">Work</a>
-    <a href="/blog/" class="active">Writing</a>
+    <a href="/blog/" class="active" aria-current="page">Writing</a>
+    <a href="/pov/">POV</a>
   </nav>
 </header>
 
@@ -16,8 +17,9 @@
       <button class="portfolio-mobile-menu-close">✕</button>
     </div>
     <nav class="portfolio-mobile-nav">
-      <a href="{{ site.baseurl }}/" class="active">Work</a>
-      <a href="https://productandcoffee.github.io/blog/">Writing</a>
+      <a href="/">Work</a>
+      <a href="https://productandcoffee.github.io/blog/" class="active" aria-current="page">Writing</a>
+      <a href="/pov/">POV</a>
       <a href="#/about">About</a>
       <a href="https://linkedin.com/in/productandcoffee" target="_blank">LinkedIn</a>
       <a href="https://github.com/ProductAndCoffee" target="_blank">GitHub</a>
